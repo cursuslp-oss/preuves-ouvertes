@@ -966,7 +966,7 @@
       selectOne: "-- Select --",
       verifiedBadge: "Verified",
       verifiedNotice: "Every submitted case is manually verified and validated before publication in the database.",
-      footerCredit: 'Project initiated by <a href="https://www.biocursus.com" target="_blank" rel="noopener">Mathieu Magnoac</a> — functional biology practitioner',
+      footerCredit: 'Project initiated by <a href="https://www.biocursus.com" target="_blank" rel="noopener">Mathieu Magnoac</a> — functional health practitioner',
       footerLicense: "MIT License — Free to use, modify and redistribute",
       footerDisclaimer: "Cases presented are anonymized and documented within a functional biology framework. This database does not constitute medical advice. Each situation is individual. Functional thresholds shown are drawn from nutritional therapy and functional biology literature and may differ from laboratory reference ranges."
     }
@@ -1373,7 +1373,7 @@ Describe your case and I'll generate the block.`;
     document.getElementById('stats-bar').innerHTML = `
       <div class="stat"><div class="stat-num">${CASES.length}</div><div class="stat-label">${t('statCases')}</div></div>
       <div class="stat"><div class="stat-num">${totalMarkers}</div><div class="stat-label">${t('statMarkers')}</div></div>
-      <div class="stat"><div class="stat-num">${practitioners}</div><div class="stat-label">${LANG === 'fr' ? 'Praticien' : 'P'}${practitioners > 1 ? pLabel[1] : pLabel[0]}</div></div>
+      <div class="stat"><div class="stat-num">${practitioners}</div><div class="stat-label">${LANG === 'fr' ? 'Praticien ' : 'P'}${practitioners > 1 ? pLabel[1] : pLabel[0]}</div></div>
     `;
 
     // About

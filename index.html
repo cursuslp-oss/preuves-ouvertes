@@ -212,6 +212,20 @@
       color: var(--text-light);
     }
     .tag--duration { background: var(--accent-light); color: var(--accent-dark); }
+    .tag--verified { background: #e8f5e9; color: #2e7d32; }
+    .verified-notice {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 16px;
+      background: #e8f5e9;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #2e7d32;
+      font-weight: 500;
+      margin-top: 16px;
+    }
+    .verified-notice svg { flex-shrink: 0; }
     .case-complaint { width: 100%; font-size: 0.9rem; color: var(--text); margin-top: 4px; }
     .case-conventional {
       width: 100%;
@@ -741,19 +755,19 @@
   const T = {
     fr: {
       title: "Preuves Ouvertes",
-      lead: "On obtient des résultats concrets en santé fonctionnelle. Maintenant, on les documente. Marqueurs biologiques avant/après. Protocoles. Résultats. Tout est public, vérifiable, et accessible à tous.",
+      lead: "Donner à la biologie fonctionnelle ce qu'elle n'a pas encore : des preuves publiques, vérifiables, accessibles à tous. Marqueurs biologiques avant/après. Protocoles. Résultats. Tout est documenté, ouvert, et consultable par n'importe qui.",
       quote: "\"Toute vérité passe par trois étapes. D'abord elle est ridiculisée. Ensuite elle est violemment combattue. Enfin, elle est acceptée comme une évidence.\"",
       statCases: "Cas documentés",
       statMarkers: "Marqueurs suivis",
       statPractitioners: "contributeur||contributeurs",
       aboutTitle: "Pourquoi ce projet",
-      aboutSub: "Personne ne finance d'essais cliniques sur ce qui n'est pas brevetable. Alors on documente nous-mêmes.",
-      aboutP1: "James Lind a prouvé en 1747 que le jus de citron guérissait le scorbut. L'adoption officielle a pris 48 ans. La vitamine C n'a été isolée qu'en 1928. On n'a pas attendu de comprendre le mécanisme pour agir sur ce qui marchait. Semmelweis a prouvé que se laver les mains sauvait des vies en obstétrique. Ses pairs l'ont fait interner. Barry Marshall a bu une culture de H. pylori pour prouver que les ulcères n'étaient pas \"du stress\". Nobel 20 ans plus tard.",
-      aboutP2: "Le schéma se répète : des résultats concrets, mesurables, reproductibles, qui mettent des décennies à entrer dans les protocoles officiels. Pas parce qu'on ne sait pas. Parce que le système fonctionne au rythme de ceux qui le financent, et ce qui n'est pas brevetable n'intéresse personne.",
-      aboutP3: "En mathématiques, ce verrouillage vient de sauter. Levent Alpöge a résolu le problème le plus prestigieux au monde (l'hypothèse de Riemann) et l'a publié en ligne. Vérification publique en 2 jours, au lieu de 8 ans dans une revue académique. La preuve est vraie ou elle est fausse : elle n'a pas besoin qu'un comité décide si elle a le droit d'exister.",
-      aboutP4: "On applique la même logique à la santé fonctionnelle. Un zinc à 600 µg/L corrigé à 1200 avec disparition des symptômes, c'est un fait biologique. Ça n'a pas besoin d'une revue à comité de lecture pour être vrai. Ce projet documente les résultats que le système ne regarde pas. Chaque cas est anonymisé, standardisé, vérifiable. La base est publique : tout praticien peut la consulter, y contribuer, ou s'en inspirer.",
+      aboutSub: "L'objectif : sortir la biologie fonctionnelle du \"crois-moi sur parole\" en documentant publiquement les résultats que le système ne finance pas.",
+      aboutP1: "Aujourd'hui, des praticiens obtiennent des résultats concrets et mesurables avec leurs clients. Mais ces résultats n'existent nulle part publiquement. Pas de base de données, pas de cas documentés, rien de consultable. Quand quelqu'un demande \"est-ce que ça marche ?\", il n'y a aucun endroit où aller vérifier. L'objectif de ce projet est simple : créer cet endroit. Une base publique de cas réels, anonymisés, avec des marqueurs biologiques avant/après, les protocoles utilisés, et les résultats obtenus.",
+      aboutP2: "Personne ne finance d'essais cliniques sur ce qui n'est pas brevetable. Les résultats existent, mais ils restent dans les dossiers de chaque praticien, isolés. James Lind a prouvé en 1747 que le citron guérissait le scorbut : 48 ans avant l'adoption officielle. Semmelweis a prouvé que le lavage des mains sauvait des vies : ses pairs l'ont fait interner. Le schéma se répète : des résultats concrets qui mettent des décennies à être reconnus, parce que le système avance au rythme de ceux qui le financent.",
+      aboutP3: "En mathématiques, ce verrouillage vient de sauter. Levent Alpöge a résolu l'hypothèse de Riemann et l'a publié en ligne. Vérification publique en 2 jours, au lieu de 8 ans dans une revue académique. Une preuve est vraie ou fausse : elle n'a pas besoin qu'un comité décide si elle a le droit d'exister.",
+      aboutP4: "On applique la même logique. Un zinc à 600 µg/L corrigé à 1200 avec disparition des symptômes, c'est un fait biologique. Ça n'a pas besoin d'une revue à comité de lecture pour être vrai. Chaque cas soumis est vérifié manuellement avant publication. La base est publique : tout praticien peut la consulter, y contribuer, ou s'en inspirer. On passe du \"crois-moi sur parole\" au \"regarde les données toi-même\".",
       casesTitle: "Cas documentés",
-      casesSub: "Chaque fiche suit un format standardisé. Profil anonyme, marqueurs biologiques avant/après, protocole, résultat clinique.",
+      casesSub: "Chaque fiche suit un format standardisé. Profil anonyme, marqueurs biologiques avant/après, protocole, résultat clinique. Chaque cas est vérifié manuellement avant publication.",
       followUp: "Suivi",
       markersLabel: "Marqueurs biologiques",
       protocolLabel: "Protocole appliqué",
@@ -762,7 +776,7 @@
       howtoSub: "Tu es praticien en biologie fonctionnelle, naturopathe, nutrithérapeute ? Voici comment utiliser cette base et y contribuer.",
       step1: "<strong>Consulte les cas existants.</strong> Tous les cas documentés sont en accès libre sur cette page. Tu peux t'en servir comme références dans ta pratique.",
       step2: "<strong>Ajoute tes propres cas.</strong> Le plus simple : utilise la section \"Ajouter un cas avec l'IA\" ci-dessous. Tu copies un texte dans ton IA, tu lui décris ton cas, elle te génère la fiche formatée. 5 minutes, sans savoir coder.",
-      step3: "<strong>Envoie ta fiche.</strong> Tu peux l'envoyer par email ou directement sur la plateforme GitHub (un compte gratuit suffit). On l'ajoute à la base commune.",
+      step3: "<strong>Envoie ta fiche.</strong> Tu peux l'envoyer par email ou directement sur la plateforme GitHub (un compte gratuit suffit). Chaque cas est vérifié manuellement avant d'être publié dans la base.",
       step4: "<strong>Fais grandir la base.</strong> Chaque cas documenté renforce la base de preuves collective. 50 cas c'est un début. 5 000, c'est une base que plus personne ne peut ignorer.",
       contributeTitle: "Contribuer un cas",
       contributeSub: "Envoie ta fiche de cas (générée par l'IA ci-dessous) ou dépose-la directement sur la page du projet :",
@@ -846,25 +860,27 @@
       consentRequired: "Coche les 3 engagements pour pouvoir soumettre.",
       optional: "optionnel",
       selectOne: "-- Choisir --",
+      verifiedBadge: "Vérifié",
+      verifiedNotice: "Chaque cas soumis est vérifié et validé manuellement avant publication dans la base.",
       footerCredit: 'Projet initié par <a href="https://www.biocursus.com" target="_blank" rel="noopener">Mathieu Magnoac</a> — praticien en biologie fonctionnelle',
       footerLicense: "Licence MIT — Libre d'utilisation, de modification et de redistribution",
       footerDisclaimer: "Les cas présentés sont anonymisés et documentés dans un cadre de biologie fonctionnelle. Cette base ne constitue pas un avis médical. Chaque situation est individuelle. Les seuils fonctionnels indiqués sont issus de la littérature en nutrithérapie et biologie fonctionnelle et peuvent différer des valeurs de référence des laboratoires d'analyses."
     },
     en: {
       title: "Open Evidence",
-      lead: "We get real results in functional health. Now we document them. Before/after biological markers. Protocols. Outcomes. Everything is public, verifiable, and accessible to all.",
+      lead: "Giving functional health what it doesn't have yet: public, verifiable evidence accessible to all. Before/after biological markers. Protocols. Outcomes. Everything is documented, open, and available to anyone.",
       quote: "\"All truth passes through three stages. First, it is ridiculed. Second, it is violently opposed. Third, it is accepted as self-evident.\"",
       statCases: "Documented cases",
       statMarkers: "Markers tracked",
       statPractitioners: "contributor||contributors",
       aboutTitle: "Why this project",
-      aboutSub: "Nobody funds clinical trials for what can't be patented. So we document the results ourselves.",
-      aboutP1: "James Lind proved in 1747 that lemon juice cured scurvy. Official adoption took 48 years. Vitamin C wasn't isolated until 1928. We didn't wait to understand the mechanism before acting on what worked. Semmelweis proved that hand-washing saved lives in obstetrics. His peers had him committed. Barry Marshall drank a culture of H. pylori to prove ulcers weren't caused by stress. Nobel Prize 20 years later.",
-      aboutP2: "The pattern repeats: concrete, measurable, reproducible results that take decades to enter official protocols. Not because we don't know. Because the system moves at the pace of those who fund it, and what can't be patented interests no one.",
-      aboutP3: "In mathematics, this lock just broke. Levent Alpöge solved the most prestigious problem in the world (the Riemann hypothesis) and published it online. Public verification in 2 days, instead of 8 years through an academic journal. A proof is true or it's false: it doesn't need a committee to decide whether it's allowed to exist.",
-      aboutP4: "We apply the same logic to functional health. A zinc level at 600 µg/L corrected to 1200 with symptom resolution is a biological fact. It doesn't need a peer-reviewed journal to be true. This project documents the results the system ignores. Each case is anonymized, standardized, verifiable. The database is public: any practitioner can consult it, contribute to it, or draw from it.",
+      aboutSub: "The goal: move functional health out of \"take my word for it\" by publicly documenting the results that nobody funds.",
+      aboutP1: "Practitioners are getting concrete, measurable results with their clients every day. But those results don't exist publicly anywhere. No database, no documented cases, nothing to consult. When someone asks \"does this actually work?\", there's nowhere to go check. The goal of this project is simple: create that place. A public database of real, anonymized cases with before/after biological markers, protocols used, and outcomes achieved.",
+      aboutP2: "Nobody funds clinical trials for what can't be patented. The results exist, but they stay locked in each practitioner's files, isolated. James Lind proved in 1747 that lemon juice cured scurvy: 48 years before official adoption. Semmelweis proved hand-washing saved lives: his peers had him committed. The pattern repeats: concrete results that take decades to be recognized, because the system moves at the pace of those who fund it.",
+      aboutP3: "In mathematics, this lock just broke. Levent Alpöge solved the Riemann hypothesis and published it online. Public verification in 2 days, instead of 8 years through an academic journal. A proof is true or it's false: it doesn't need a committee to decide whether it's allowed to exist.",
+      aboutP4: "We apply the same logic. A zinc level at 600 µg/L corrected to 1200 with symptom resolution is a biological fact. It doesn't need a peer-reviewed journal to be true. Every submitted case is manually verified before publication. The database is public: any practitioner can consult it, contribute to it, or draw from it. We're moving from \"take my word for it\" to \"see the data for yourself\".",
       casesTitle: "Documented cases",
-      casesSub: "Each case file follows a standardized format. Anonymous profile, before/after biological markers, protocol, clinical outcome.",
+      casesSub: "Each case file follows a standardized format. Anonymous profile, before/after biological markers, protocol, clinical outcome. Every case is manually verified before publication.",
       followUp: "Follow-up",
       markersLabel: "Biological markers",
       protocolLabel: "Applied protocol",
@@ -873,7 +889,7 @@
       howtoSub: "You're a functional biology practitioner, naturopath, or nutritional therapist? Here's how to use and contribute to this database.",
       step1: "<strong>Browse existing cases.</strong> All documented cases are freely accessible on this page. Use them as references in your practice.",
       step2: "<strong>Add your own cases.</strong> The easiest way: use the \"Add a case with AI\" section below. Copy a text into your AI, describe your case, and it generates the formatted file. 5 minutes, no coding needed.",
-      step3: "<strong>Send your file.</strong> You can email it or submit it directly on the GitHub platform (a free account is all you need). We add it to the shared database.",
+      step3: "<strong>Send your file.</strong> You can email it or submit it directly on the GitHub platform (a free account is all you need). Every case is manually verified before being published in the database.",
       step4: "<strong>Help the database grow.</strong> Each documented case strengthens the collective evidence base. 50 cases is a start. 5,000 is a database no one can ignore.",
       contributeTitle: "Contribute a case",
       contributeSub: "Send your case file (generated by the AI below) or submit it directly on the project page:",
@@ -948,6 +964,8 @@
       consentRequired: "Check all 3 commitments to submit.",
       optional: "optional",
       selectOne: "-- Select --",
+      verifiedBadge: "Verified",
+      verifiedNotice: "Every submitted case is manually verified and validated before publication in the database.",
       footerCredit: 'Project initiated by <a href="https://www.biocursus.com" target="_blank" rel="noopener">Mathieu Magnoac</a> — functional biology practitioner',
       footerLicense: "MIT License — Free to use, modify and redistribute",
       footerDisclaimer: "Cases presented are anonymized and documented within a functional biology framework. This database does not constitute medical advice. Each situation is individual. Functional thresholds shown are drawn from nutritional therapy and functional biology literature and may differ from laboratory reference ranges."
@@ -1113,7 +1131,7 @@ Describe your case and I'll generate the block.`;
   // ============================================================
   //  FORM HELPERS
   // ============================================================
-  const CONTACT_EMAIL = 'preuves.ouvertes@proton.me';
+  const CONTACT_EMAIL = 'cursus.lp@gmail.com';
 
   function renderMarkerRow() {
     return `<div class="dynamic-row dynamic-row--marker">
@@ -1379,6 +1397,7 @@ Describe your case and I'll generate the block.`;
           </div>
           <div class="case-meta">
             <span class="tag tag--duration">${t('followUp')} ${loc(c.duration)}</span>
+            <span class="tag tag--verified">✓ ${t('verifiedBadge')}</span>
           </div>
           <div class="case-complaint">${loc(c.complaint)}</div>
           <div class="case-conventional">${loc(c.conventional)}</div>
@@ -1408,6 +1427,7 @@ Describe your case and I'll generate the block.`;
         </div>
       </article>`;
     });
+    ch += `<div class="verified-notice"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>${t('verifiedNotice')}</div>`;
     document.getElementById('cases-container').innerHTML = ch;
 
     // How to
